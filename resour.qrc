@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/mg">
+        <file>img/welcome.png</file>
+        <file>img/search.png</file>
+    </qresource>
+</RCC>

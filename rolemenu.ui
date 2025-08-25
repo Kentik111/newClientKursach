@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>rolemenu</class>
+ <widget class="QDialog" name="rolemenu">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>569</width>
+    <height>430</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <widget class="QGroupBox" name="groupBox">
+   <property name="geometry">
+    <rect>
+     <x>70</x>
+     <y>80</y>
+     <width>431</width>
+     <height>181</height>
+    </rect>
+   </property>
+   <property name="title">
+    <string/>
+   </property>
+   <widget class="QLabel" name="label">
+    <property name="geometry">
+     <rect>
+      <x>40</x>
+      <y>50</y>
+      <width>66</width>
+      <height>18</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">font-family: Arial, sans-serif;
+font-size: 20px;
+color: darkblue;</string>
+    </property>
+    <property name="text">
+     <string>Логин</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_2">
+    <property name="geometry">
+     <rect>
+      <x>40</x>
+      <y>110</y>
+      <width>66</width>
+      <height>18</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">font-family: Arial, sans-serif;
+font-size: 20px;
+color: darkblue;</string>
+    </property>
+    <property name="text">
+     <string>Роль</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="loginLineEdit">
+    <property name="geometry">
+     <rect>
+      <x>110</x>
+      <y>45</y>
+      <width>291</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">font-family: Arial, sans-serif;
+font-size: 20px;
+color: darkblue;</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="roleLineEdit">
+    <property name="geometry">
+     <rect>
+      <x>110</x>
+      <y>105</y>
+      <width>291</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">font-family: Arial, sans-serif;
+font-size: 20px;
+color: darkblue;</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QLabel" name="label_3">
+   <property name="geometry">
+    <rect>
+     <x>60</x>
+     <y>20</y>
+     <width>461</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel {
+    color: #001a33;             
+    font-size: 25px;             
+    font-weight: bold;           
+    font-family: &quot;Arial&quot;;       
+    background-color: #f0f5ff;  
+    border: 2px solid #668cff; 
+    border-radius: 10px;         
+    padding: 8px 12px;           
+    qproperty-alignment: AlignCenter; 
+}</string>
+   </property>
+   <property name="text">
+    <string>Изменение роли пользователя</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="exitButton">
+   <property name="geometry">
+    <rect>
+     <x>150</x>
+     <y>330</y>
+     <width>291</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">font-family: Arial, sans-serif;
+font-size: 20px;
+background-color: darkred; 
+color: white;</string>
+   </property>
+   <property name="text">
+    <string>Вернуться в главное меню</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="roleButton">
+   <property name="geometry">
+    <rect>
+     <x>150</x>
+     <y>270</y>
+     <width>291</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">font-family: Arial, sans-serif;
+font-size: 20px;
+background-color: darkblue; 
+color: white;</string>
+   </property>
+   <property name="text">
+    <string>Изменить роль пользователя</string>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
